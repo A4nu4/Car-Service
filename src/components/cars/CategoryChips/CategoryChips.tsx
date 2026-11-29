@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/Button";
+import { Button } from "@/components/ui/Button/Button";
 import type { CategoryFilter, FilterOption } from "@/types/car";
 import "./CategoryChips.css";
 

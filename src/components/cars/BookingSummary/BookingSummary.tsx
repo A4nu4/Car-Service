@@ -1,8 +1,8 @@
 import "./BookingSummary.css";
 
-import { Button } from "@/components/ui/Button";
-import { Card } from "@/components/ui/Card";
-import { TextField } from "@/components/ui/Field";
+import { Button } from "@/components/ui/Button/Button";
+import { Card } from "@/components/ui/Card/Card";
+import { TextField } from "@/components/ui/Field/Field";
 import { useQuote } from "@/hooks/useQuote";
 import type { Car } from "@/types/car";
 import { formatPrice } from "@/utils/formatPrice";

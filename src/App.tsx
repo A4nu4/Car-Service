@@ -2,11 +2,11 @@ import { Route, Routes } from "react-router-dom";
 
 import { RootLayout } from "@/components/layout/RootLayout";
 
-import { CarDetailPage } from "./pages/CarDetailPage";
-import { HomePage } from "./pages/HomePage";
-import { CarsPage } from "./pages/CarsPage";
-import { LocationsPage } from "./pages/LocationsPage";
-import { HowItWorksPage } from "./pages/HowItWorksPage";
+import { CarDetailPage } from "./pages/CarDetailsPage/CarDetailsPage";
+import { HomePage } from "./pages/HomePage/HomePage";
+import { CarsPage } from "./pages/CarsPage/CarsPage";
+import { LocationsPage } from "./pages/LocationsPage/LocationsPage";
+import { HowItWorksPage } from "./pages/HowItWorksPage/HowItWorksPage";
 
 function Placeholder({ title }: { title: string }) {
   return (

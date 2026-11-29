@@ -3,11 +3,11 @@ import "./Navbar.css";
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 
-import { IconButton } from "@/components/ui/Button";
+import { IconButton } from "@/components/ui/Button/Button";
 import { MenuIcon } from "@/components/ui/icons";
 
-import { AuthActions } from "./AuthActions";
-import { MobileMenu } from "./MobileMenu";
+import { AuthActions } from "../AuthActions";
+import { MobileMenu } from "../MobileMenu/MobileMenu";
 import { NAV_LINKS } from "./navLinks";
 
 interface NavbarProps {

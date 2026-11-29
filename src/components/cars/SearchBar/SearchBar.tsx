@@ -2,8 +2,8 @@ import "./SearchBar.css";
 
 import { type FormEvent, useState } from "react";
 
-import { Button } from "@/components/ui/Button";
-import { SelectField, TextField } from "@/components/ui/Field";
+import { Button } from "@/components/ui/Button/Button";
+import { SelectField, TextField } from "@/components/ui/Field/Field";
 import { CATEGORY_LABELS } from "@/data/labels";
 import type { SearchValues } from "@/types/search";
 

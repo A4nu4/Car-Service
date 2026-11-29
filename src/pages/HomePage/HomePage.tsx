@@ -3,11 +3,11 @@ import "./HomePage.css";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-import { CarCard } from "@/components/cars/CarCard";
-import { CategoryChips } from "@/components/cars/CategoryChips";
-import { SearchBar } from "@/components/cars/SearchBar";
-import { Button } from "@/components/ui/Button";
-import { CardMedia } from "@/components/ui/Card";
+import { CarCard } from "@/components/cars/CarCard/CarCard";
+import { CategoryChips } from "@/components/cars/CategoryChips/CategoryChips";
+import { SearchBar } from "@/components/cars/SearchBar/SearchBar";
+import { Button } from "@/components/ui/Button/Button";
+import { CardMedia } from "@/components/ui/Card/Card";
 import { CATEGORY_FILTERS } from "@/data/labels";
 import { useCars } from "@/hooks/useCars";
 import type { CategoryFilter } from "@/types/car";

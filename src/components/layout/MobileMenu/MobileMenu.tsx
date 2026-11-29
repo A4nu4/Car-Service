@@ -1,8 +1,8 @@
 import { useEffect, useRef } from "react";
 import { CloseIcon } from "@/components/ui/icons";
 import { NavLink } from "react-router-dom";
-import type { NavItem } from "./navLinks";
-import { AuthActions } from "./AuthActions";
+import type { NavItem } from "../Navbar/navLinks";
+import { AuthActions } from "../AuthActions";
 import "./MobileMenu.css";
 
 interface MobileMenuProps {

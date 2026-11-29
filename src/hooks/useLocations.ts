@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 
-import { fetchLocations } from "@/api/location";
+import { fetchLocations } from "@/api/locations";
 
 export function useLocations() {
   return useQuery({

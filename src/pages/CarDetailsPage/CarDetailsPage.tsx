@@ -1,11 +1,11 @@
-import "./CarDetailPage.css";
+import "./CarDetailsPage.css";
 
 import { Link, useParams, useSearchParams } from "react-router-dom";
 
-import { BookingSummary } from "@/components/cars/BookingSummary";
-import { type Spec, SpecList } from "@/components/cars/SpecList";
-import { Button, ButtonLink } from "@/components/ui/Button";
-import { CardMedia } from "@/components/ui/Card";
+import { BookingSummary } from "@/components/cars/BookingSummary/BookingSummary";
+import { type Spec, SpecList } from "@/components/cars/SpecList/SpecList";
+import { Button, ButtonLink } from "@/components/ui/Button/Button";
+import { CardMedia } from "@/components/ui/Card/Card";
 import { CATEGORY_LABELS, TRANSMISSION_LABELS } from "@/data/labels";
 import { useCar } from "@/hooks/useCar";
 import { fromSearchParams, toSearchParams } from "@/utils/searchParams";

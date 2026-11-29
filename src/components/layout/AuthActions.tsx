@@ -1,4 +1,4 @@
-import { ButtonLink } from "@/components/ui/Button";
+import { ButtonLink } from "@/components/ui/Button/Button";
 
 interface AuthActionsProps {
   variant?: "dark" | "light";

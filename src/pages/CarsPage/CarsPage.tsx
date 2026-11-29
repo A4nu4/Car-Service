@@ -1,6 +1,6 @@
 import { useSearchParams } from "react-router-dom";
-import { CarCard } from "@/components/cars/CarCard";
-import { CategoryChips } from "@/components/cars/CategoryChips";
+import { CarCard } from "@/components/cars/CarCard/CarCard";
+import { CategoryChips } from "@/components/cars/CategoryChips/CategoryChips";
 import { CATEGORY_FILTERS } from "@/data/labels";
 import { useCarsSearch } from "@/hooks/useCarsSearch";
 import type { CarCategory, CategoryFilter } from "@/types/car";

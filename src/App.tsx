@@ -6,6 +6,7 @@ import { CarDetailPage } from "./pages/CarDetailPage";
 import { HomePage } from "./pages/HomePage";
 import { CarsPage } from "./pages/CarsPage";
 import { LocationsPage } from "./pages/LocationsPage";
+import { HowItWorksPage } from "./pages/HowItWorksPage";
 
 function Placeholder({ title }: { title: string }) {
   return (
@@ -23,10 +24,7 @@ export default function App() {
         <Route path="cars" element={<CarsPage />} />
         <Route path="cars/:id" element={<CarDetailPage />} />
         <Route path="locations" element={<LocationsPage />} />
-        <Route
-          path="how-it-works"
-          element={<Placeholder title="How it works" />}
-        />
+        <Route path="how-it-works" element={<HowItWorksPage />} />
         <Route path="help" element={<Placeholder title="Help" />} />
         <Route path="login" element={<Placeholder title="Log in" />} />
         <Route path="signup" element={<Placeholder title="Sign up" />} />

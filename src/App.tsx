@@ -4,6 +4,7 @@ import { RootLayout } from "@/components/layout/RootLayout";
 
 import { CarDetailPage } from "./pages/CarDetailPage";
 import { HomePage } from "./pages/HomePage";
+import { CarsPage } from "./pages/CarsPage";
 
 function Placeholder({ title }: { title: string }) {
   return (
@@ -18,7 +19,7 @@ export default function App() {
     <Routes>
       <Route element={<RootLayout />}>
         <Route index element={<HomePage />} />
-        <Route path="cars" element={<Placeholder title="Cars" />} />
+        <Route path="cars" element={<CarsPage />} />
         <Route path="cars/:id" element={<CarDetailPage />} />
         <Route path="locations" element={<Placeholder title="Locations" />} />
         <Route
